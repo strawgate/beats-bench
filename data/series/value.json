@@ -1426,6 +1426,12 @@
           "value": 16336,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 22769,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -2852,6 +2858,12 @@
           "value": 17704,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 17704,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -4278,6 +4290,12 @@
           "value": 114.62,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 115.53,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -5704,6 +5722,12 @@
           "value": 21.96,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 24.64,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -7130,6 +7154,12 @@
           "value": 81024,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 62846,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -8556,6 +8586,12 @@
           "value": 2724,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 2738,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -9982,6 +10018,12 @@
           "value": 111.84,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 111.7,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -11408,6 +11450,12 @@
           "value": 18.99,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 13.81,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -12816,6 +12864,12 @@
           "value": 15102,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 10044,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -14224,6 +14278,12 @@
           "value": 14383,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 14440,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -15632,6 +15692,12 @@
           "value": 113.48,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 112.75,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -17040,6 +17106,12 @@
           "value": 24.17,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 19.48,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -18448,6 +18520,12 @@
           "value": 20070,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 20304,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -19856,6 +19934,12 @@
           "value": 14401,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 14351,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -21264,6 +21348,12 @@
           "value": 114.24,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 114.61,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -22672,6 +22762,12 @@
           "value": 23.41,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 20.33,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -24080,6 +24176,12 @@
           "value": 15335,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 8172,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -25488,6 +25590,12 @@
           "value": 17733,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 17592,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -26896,6 +27004,12 @@
           "value": 115.43,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 113.8,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -28304,6 +28418,12 @@
           "value": 24.03,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 22.61,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -29712,6 +29832,12 @@
           "value": 9816,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 18048,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -31120,6 +31246,12 @@
           "value": 14861,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 14740,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -32528,6 +32660,12 @@
           "value": 113.76,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 114.62,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -33936,6 +34074,12 @@
           "value": 21.91,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 15.21,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -35344,6 +35488,12 @@
           "value": 27284,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 29718,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -36752,6 +36902,12 @@
           "value": 14821,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 14785,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -38160,6 +38316,12 @@
           "value": 114.89,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 114.09,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -39568,6 +39730,12 @@
           "value": 22.12,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 23.3,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -40976,6 +41144,12 @@
           "value": 28722,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 31626,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -42384,6 +42558,12 @@
           "value": 2735,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 2765,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -43792,6 +43972,12 @@
           "value": 111.26,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 111.43,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     },
@@ -45200,6 +45386,12 @@
           "value": 22.26,
           "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
           "run_id": "47760778043-1--publish"
+        },
+        {
+          "timestamp": "2026-12-08T06:09:57.082Z",
+          "value": 20.55,
+          "commit": "373f9c8b8a3daf3c0d3bec70352c0fe099e6c295",
+          "run_id": "47998956197-1--publish"
         }
       ]
     }
